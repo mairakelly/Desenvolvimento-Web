@@ -41,7 +41,7 @@ namespace DW01.Controllers
                 return View();
             }
         
-            return Content($"Produto recebido: {nome}");
+            return Content($"Produto pesquisando: {nome}");
         }
 
         public IActionResult Privacy()
